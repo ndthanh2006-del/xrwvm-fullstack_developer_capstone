@@ -1,13 +1,8 @@
-# from django.contrib import admin
-# from .models import related models
+from django.contrib import admin
+from .models import Review
 
-
-# Register your models here.
-
-# CarModelInline class
-
-# CarModelAdmin class
-
-# CarMakeAdmin class with CarModelInline
-
-# Register models here
+@admin.register(Review)
+class ReviewAdmin(admin.ModelAdmin):
+    list_display = ("id", "name", "dealership", "sentiment", "created_at")
+    list_filter = ("sentiment", "dealership")
+    search_fields = ("name", "review")
