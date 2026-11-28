@@ -1,1 +1,182 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact AutoReview</title><link rel="stylesheet" href="/static/bootstrap.min.css"><link rel="stylesheet" href="/static/style.css"><style>body{background:#f5f7fa;font-family:Arial;color:#24364b}.contact-wrap{max-width:900px;margin:55px auto;padding:25px}.contact-card{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:white;padding:30px;border-radius:14px;border:1px solid #ddd}.contact-card img{width:100%;border-radius:10px}.contact-card p{line-height:1.8;color:#667085}@media(max-width:650px){.contact-card{grid-template-columns:1fr}}</style></head><body><nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise"><div class="container-fluid"><h2>AutoReview</h2><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link" href="/">Home</a></li><li class="nav-item"><a class="nav-link" href="/about/">About Us</a></li><li class="nav-item"><a class="nav-link active" href="/contact/">Contact Us</a></li></ul><a class="nav-link" href="http://localhost:3000/dealers">Dealerships</a></div></nav><main class="contact-wrap"><h1>Contact Us</h1><p>Questions about the AutoReview platform? Our support team is happy to help.</p><section class="contact-card"><img src="/static/contactus.png" alt="Contact our support team"><div><h2>Customer Support</h2><p><strong>Email:</strong> support@autoreview.example</p><p><strong>Phone:</strong> +1 (800) 555-0142</p><p><strong>Office:</strong> 100 Market Street, Kansas City, KS 66101</p><p><strong>Hours:</strong> Monday–Friday, 9:00 AM–5:00 PM (Central Time)</p></div></section></main></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Best Cars</title>
+
+    <!-- Required CSS stylesheets -->
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+
+    <style>
+        body {
+            background: #f5f7fa;
+            color: #24364b;
+            font-family: Arial, sans-serif;
+        }
+
+        .contact-container {
+            max-width: 1050px;
+            margin: 45px auto;
+            padding: 25px;
+        }
+
+        .contact-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .contact-header h1 {
+            font-weight: bold;
+        }
+
+        .contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .contact-image {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+
+        .contact-image img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 12px;
+        }
+
+        .contact-details {
+            flex: 1;
+            min-width: 250px;
+            line-height: 2;
+        }
+
+        .contact-details h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-details a {
+            color: #087f8c;
+            text-decoration: none;
+        }
+
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-light"
+         style="background-color: darkturquoise;">
+
+        <div class="container-fluid">
+
+            <h2>Best Cars</h2>
+
+            <ul class="navbar-nav me-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/about/">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       aria-current="page"
+                       href="/contact/">
+                        Contact Us
+                    </a>
+                </li>
+
+            </ul>
+
+            <a class="nav-link" href="http://localhost:3000/dealers">
+                Dealerships
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- Contact section -->
+    <main class="contact-container">
+
+        <header class="contact-header">
+            <h1>Contact Us</h1>
+
+            <p>
+                Have questions or need assistance?
+                Get in touch with the Best Cars support team.
+                We are happy to help!
+            </p>
+        </header>
+
+        <section class="contact-content">
+
+            <!-- Contact image -->
+            <div class="contact-image">
+
+                <img
+                    src="/static/contact.jpg"
+                    alt="Contact our support team"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x400?text=Best+Cars+Support';"
+                >
+
+            </div>
+
+            <!-- Contact information -->
+            <div class="contact-details">
+
+                <h2>Get in Touch</h2>
+
+                <p>
+                    <strong>Email:</strong><br>
+                    <a href="mailto:support@autoreview.example">
+                        support@autoreview.example
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Phone:</strong><br>
+                    +1 (800) 555-0199
+                </p>
+
+                <p>
+                    <strong>Office Address:</strong><br>
+                    Best Cars Customer Support<br>
+                    123 Business Avenue<br>
+                    Houston, Texas, USA
+                </p>
+
+                <p>
+                    <strong>Business Hours:</strong><br>
+                    Monday - Friday: 9:00 AM - 5:00 PM
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
